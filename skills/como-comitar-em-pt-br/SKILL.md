@@ -1,6 +1,6 @@
 ---
 name: como-comitar-em-pt-br
-description: Use quando precisar criar commits em qualquer projeto. Define as regras obrigatórias de commit: português do Brasil, conventional commits, small commits, nunca em master/main, nunca push ou operações destrutivas sem perguntar ao usuário.
+description: "Use quando precisar criar commits em qualquer projeto. Define as regras obrigatórias de commit: português do Brasil, conventional commits, small commits, nunca em master/main, nunca push ou operações destrutivas sem perguntar ao usuário."
 ---
 
 ## Quick Start

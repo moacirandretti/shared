@@ -1,6 +1,6 @@
 ---
 name: gerar-postmortem
-description: Use quando o usuário solicitar a criação de um documento de post-mortem após a resolução de um incidente. Oferece dois modos - entrevista interativa ou extração de contexto existente. Gera documento blameless seguindo práticas do Google SRE Book.
+description: "Use quando o usuário solicitar a criação de um documento de post-mortem após a resolução de um incidente. Oferece dois modos - entrevista interativa ou extração de contexto existente. Gera documento blameless seguindo práticas do Google SRE Book."
 ---
 
 ## Objetivo
