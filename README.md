@@ -24,6 +24,7 @@ npx skills add moacirandretti/shared
 
 | Skill | Description |
 |-------|-------------|
+| [auditoria-ux-pwa](skills/auditoria-ux-pwa) | Explores a PWA with Playwright and proposes UX and screen improvements (written in Portuguese) |
 | [como-comitar-em-pt-br](skills/como-comitar-em-pt-br) | Commit rules in Brazilian Portuguese following conventional commits |
 | [explain-to-me-in-svg](skills/explain-to-me-in-svg) | Generates educational Excalidraw-style SVGs to explain technical concepts |
 | [gerar-postmortem](skills/gerar-postmortem) | Creates blameless post-mortem documents following Google SRE practices |
@@ -83,6 +84,7 @@ npx skills add moacirandretti/shared
 
 | Skill | Descrição |
 |-------|-----------|
+| [auditoria-ux-pwa](skills/auditoria-ux-pwa) | Explora um PWA com Playwright e propõe melhorias de UX e de telas |
 | [como-comitar-em-pt-br](skills/como-comitar-em-pt-br) | Regras de commit em português do Brasil seguindo conventional commits |
 | [explain-to-me-in-svg](skills/explain-to-me-in-svg) | Gera SVGs educativos estilo Excalidraw para explicar conceitos técnicos |
 | [gerar-postmortem](skills/gerar-postmortem) | Cria documentos de post-mortem blameless seguindo práticas do Google SRE |
